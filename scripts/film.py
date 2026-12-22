@@ -1,6 +1,7 @@
 """检查成片：规格、冻帧、黑帧、切点、响度，并导出三类图。只需要 ffmpeg。
-用法：python film.py 成片.mp4 [--out 目录] [--gap 3.0] [--strip 3.2-4.0]
+用法：python film.py 成片.mp4 [--out 目录] [--gap 3.0] [--strip 3.2-4.0] [--cut 0.12] [--at 3.2,7.8]
 --strip：把这一段的每一帧都导出来，看快动作；最多 48 帧。
+--cut：画面突变多大算切点，越小越灵敏。--at：手工给切点时间，不再自动找。
 ffmpeg 不在 PATH 时，用环境变量 FFMPEG 指到 ffmpeg 可执行文件。"""
 import argparse
 import glob
@@ -12,7 +13,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-切点阈值 = .30      # 画面突变多大算切点
+切点阈值 = .12      # 画面突变多大算切点，还要比前后几帧高出三倍才算
 冻帧秒 = 1.0        # 静止多久才报
 每张格数 = 24       # 接触表最多几格
 切点上限 = 24       # 最多导出几个切点的帧条
@@ -37,12 +38,25 @@ def 秒数(文, 名):
     return [float(x) for x in re.findall(名 + r"[:=]\s*(-?[\d.]+)", 文)]
 
 
+def 找切点(时, 分, 阈):
+    """突变分数要够高，还要是前后几帧里的尖峰，免得把快动作当成切换"""
+    出 = []
+    for i, (t, s) in enumerate(zip(时, 分)):
+        邻 = sorted(分[max(0, i - 4):i] + 分[i + 1:i + 5])
+        平 = 邻[len(邻) // 2] if 邻 else 0
+        if t > .2 and s >= 阈 and s >= 平 * 3 and s == max(分[max(0, i - 2):i + 3]):
+            出.append((t, s))
+    return 出
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("片")
     p.add_argument("--out", default="看")
     p.add_argument("--gap", type=float, default=0, help="接触表每隔几秒取一格，默认自动")
     p.add_argument("--strip", default="", help="起-止秒，例如 3.2-4.0")
+    p.add_argument("--cut", type=float, default=切点阈值)
+    p.add_argument("--at", default="", help="手工给切点秒数，逗号隔开")
     a = p.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf8")
@@ -61,7 +75,7 @@ def main():
     # 三项检查各跑一遍，互不依赖
     任务 = {
         "冻": [ff, "-hide_banner", "-i", a.片, "-an", "-vf", f"freezedetect=n=-60dB:d={冻帧秒}", "-f", "null", "-"],
-        "切": [ff, "-hide_banner", "-i", a.片, "-an", "-vf", f"scale=320:-2,select='gt(scene,{切点阈值})',metadata=print", "-f", "null", "-"],
+        "切": [ff, "-hide_banner", "-i", a.片, "-an", "-vf", f"scale=320:-2,select='gte(scene,0)',metadata=print", "-f", "null", "-"],
         "黑": [ff, "-hide_banner", "-i", a.片, "-an", "-vf", "blackdetect=d=0.1:pix_th=0.06", "-f", "null", "-"],
     }
     if 有声:
@@ -74,9 +88,12 @@ def main():
     print("静止段：", "，".join(f"{x:.1f}–{y:.1f} 秒" for x, y in zip(起, 停)) or "没有")
     黑 = list(zip(秒数(出["黑"], "black_start"), 秒数(出["黑"], "black_end")))
     print("黑屏段：", "，".join(f"{x:.1f}–{y:.1f} 秒" for x, y in 黑) or "没有")
-    切 = 秒数(出["切"], "pts_time")
-    print(f"切点 {len(切)} 个：", "，".join(f"{x:.2f}" for x in 切) or "没有（一镜到底，或换景很柔）")
+    点 = 找切点(秒数(出["切"], "pts_time"), 秒数(出["切"], "scene_score"), a.cut)
+    切 = [float(x) for x in a.at.split(",")] if a.at else [t for t, _ in 点]
+    分 = {t: s for t, s in 点}
+    print(f"切点 {len(切)} 个：", "，".join(f"{x:.2f}" + (f"（{分[x]:.2f}）" if x in 分 else "") for x in 切) or f"没检出。同色调的硬切可能漏掉，对着接触表数一遍，或用 --cut {a.cut / 2:.2f} 重跑")
     if 切:
+        print("明暗接近的硬切测不出来，对着接触表再数一遍；漏了就用 --at 手工给")
         段 = [y - x for x, y in zip([0] + 切, 切 + [长])]
         print(f"最长一镜 {max(段):.1f} 秒，最短 {min(段):.1f} 秒")
     if 有声:
