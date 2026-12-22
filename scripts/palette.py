@@ -29,8 +29,13 @@ def 取色(路径, 数量):
         from PIL import Image
     except ImportError:
         sys.exit("取色需要 Pillow。没有的话，用任意取色器从图里挑也行。")
-    图 = Image.open(路径).convert("RGB")
+    图 = Image.open(路径).convert("RGBA")
     图.thumbnail((400, 400), Image.Resampling.NEAREST)      # 不插值，免得混出图里没有的颜色
+    点 = [p[:3] for p in zip(*[iter(图.tobytes())] * 4) if p[3] > 128]      # 透明的地方不算
+    if not 点:
+        sys.exit("这张图全是透明的。")
+    图 = Image.new("RGB", (len(点), 1))
+    图.putdata(点)
     小 = 图.quantize(数量, method=Image.Quantize.MEDIANCUT, kmeans=数量).convert("RGB")
     总 = 小.width * 小.height
     print("占比    色值      配白字  配黑字")
