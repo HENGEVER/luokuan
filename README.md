@@ -1,0 +1,66 @@
+# 一眼真 · yiyan-zhen
+
+一个给 Claude Code 等 AI 助手用的设计 skill。目标是让做出来的东西一眼看出“这是专门为这件事做的”，并且让人想继续看。
+
+*A design skill for AI agents (written in Chinese): web, UI, slides, posters, branding, social, charts, illustration, motion and 3D. It asks for a concrete source behind every major choice, spends boldness in one place, and trusts only rendered output.*
+
+## 管什么
+
+网页、界面和仪表盘、PPT 和报告、海报和印刷、logo 和品牌、社媒图、图表和信息图、插画和图标、动画和视频、3D，以及中文排印。
+
+## 和别的设计 skill 有什么不同
+
+- **先找出处，后做样式**。每个大决定都要指到题材里一件具体的东西，换个名字就不成立。
+- **清单放在最后用**。只列禁令，模型会躲进下一种套路，用了本 skill 也会长出自己的套路，所以 `anti-ai.md` 里连它自己的老毛病也记着。
+- **中文优先**。断行、标点、字距、行长都按中文写。
+- **看得见的检查**。几个小工具负责截图、抽帧、对比度、溢出、灰度、冻帧和响度。
+- **会记住你的口味**。用户的意见和用过的外观写进 `references/taste.md`，下次不重样。
+
+## 安装
+
+```powershell
+git clone https://github.com/HENGEVER/yiyan-zhen.git "$env:USERPROFILE\.claude\skills\yiyan-zhen"
+```
+
+macOS 和 Linux：
+
+```bash
+git clone https://github.com/HENGEVER/yiyan-zhen.git ~/.claude/skills/yiyan-zhen
+```
+
+装好后，让 Claude 做任何视觉成品时会自动用上，也可以直接输入 `/yiyan-zhen`。
+
+## 工具
+
+| 工具 | 做什么 | 需要 |
+|---|---|---|
+| `scripts/look.mjs` | 给网页截图，查溢出、重叠、对比度、小字、模板零件、控制台报错 | Node 22+，Chrome 或 Edge |
+| `scripts/film.py` | 查视频规格、冻帧、黑帧、切点、响度，导出接触表和切点帧条 | Python 3，ffmpeg |
+| `scripts/palette.py` | 从图片取色，算对比度 | Python 3，取色要 Pillow |
+| `scripts/thumbs.py` | 一张图里看缩略图、灰度、眯眼、剪影 | Python 3，Pillow |
+| `scripts/subset.py` | 把中文字体裁成只剩用到的字，几 MB 变几十 KB | Python 3 |
+| `scripts/blender_start.py` | 能直接跑的 Blender 起步场景，复制出来改 | Blender 4.2 以上，在 5.3 上测过 |
+| `scripts/draw.py` | 在合题的候选里随机抽一个 | Python 3 |
+
+工具只报线索。好不好看，要打开图看。
+
+## 改成你自己的
+
+改 `references/taste.md` 就够了：换掉里面的口味，让它从你的意见里慢慢长。
+
+## 参考与致谢
+
+规则用自己的话重写，没有复制这些项目的代码和模板。每份手册末尾写了具体出处。
+
+- Anthropic：frontend-design、canvas-design（Apache-2.0），《Harness design for long-running application development》，《Getting the most out of Opus 5.6》
+- pbakaus/impeccable（Apache-2.0）、Nutlope/hallmark（MIT）、Leonxlnx/taste-skill（MIT）、emilkowalski/skills（MIT）、alchaincyf/huashu-design（MIT）
+- vercel-labs/web-interface-guidelines（MIT）、google-labs-code/design.md（Apache-2.0）
+- zarazhangrui/frontend-slides（MIT）、hugohe3/ppt-master（MIT）、tw93/Kami（MIT）、Gabberflast/academic-pptx-skill（MIT）
+- LottieFiles/motion-design-skill（MIT）、heygen-com/hyperframes（Apache-2.0）、scenario-labs/skills（MIT）
+- W3C《中文排版需求》、WCAG 2.2、Apple HIG、Datawrapper 博客、NN/g、Butterick《Practical Typography》
+
+清单和数值多为从业者经验，没有对照实验。当起点用，以眼睛看到的为准。
+
+## 许可
+
+MIT
