@@ -16,7 +16,11 @@
 - **先有主意，后做样式**。每个大决定都要指到题材里一件具体的东西，换个名字就不成立。
 - **一样不变，其余放开**。不变的那样给主线，变的那些给惊喜。
 - **分三档劲头**。简历该安静，短片该炫，不拿一套“高级感”管所有东西。
-- **字也是设计**。`references/words.md` 管作品里的字写什么、摆在哪：让字长在画面里，不贴标签，不说 AI 腔。
+- **字也是设计**。`references/words.md` 管作品里的字要不要写、写什么、摆在哪：字是平的、少的，炫交给画面，不说 AI 腔。
+- **答辩有专门一份**。`references/defense.md` 教怎么把项目拆成小块讲清楚，一张总图走到底，连评委会问什么都列好了。
+- **先治割裂，再谈转场**。`references/transitions.md`：先定一样东西从头走到尾，再搭路过的地方。
+- **审的是人，不是清单**。`references/review.md` 请来的评审像老设计师坐在旁边说话：哪一秒走了神，为什么，怎么改。
+- **能接着做**。`scripts/flow.py` 把建目录、渲染、检查、送审串起来，中断了跑一次就知道下一步。
 - **先看好的，再动手**。`references/gallery.md` 列了看过的真作品，每件写清好在哪、能借哪条规则。
 - **有一本招式菜单**。`references/moves.md` 收了好主意的例子和开场、换段、构图、画法的招，挑着用。
 - **动画讲究演**。`references/animation-craft.md` 把拉塞特 1987 年那篇论文和皮克斯的制片先后，写成了能对症查的手册。
@@ -44,6 +48,8 @@ git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 
 | 工具 | 做什么 | 需要 |
 |---|---|---|
+| `scripts/flow.py` | 总控：开工、检查、送审、收工，随时能接着做 | Python 3，其余看用到哪个 |
+| `scripts/ppt.ps1` | 把 PPT 逐页导成图，量字号和溢出 | Windows，PowerPoint |
 | `scripts/look.mjs` | 给网页截图，查溢出、重叠、对比度、小字、模板零件、控制台报错 | Node 22+，Chrome 或 Edge |
 | `scripts/render.mjs` | 把带 `window.seek(秒)` 的网页逐帧截下来，直接出 MP4 | Node 22+，Chrome 或 Edge，ffmpeg |
 | `scripts/film.py` | 查视频规格、冻帧、黑帧、切点、响度，导出接触表和切点帧条 | Python 3，ffmpeg |

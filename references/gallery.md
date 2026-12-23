@@ -4,7 +4,22 @@
 
 看的时候只问四样：第一眼是什么；字和主角什么关系；最大的和最小的差多少；哪里故意空着。
 
+## 字小、字平，画面抓人
+
+| 看哪一件 | 好在哪 | 能借的规则 |
+|---|---|---|
+| [《时之笛》海报，用的全是游戏截图](https://x.com/iamkevinhackett/status/2131163957885071639) | 三张脸放大裁开，叠成一座山，统一调色加颗粒；标题只有画宽四分之一 | 粗糙的截图也能高级：放大、裁、压色，不另搭场景 |
+| [西班牙对法国，球赛海报](https://x.com/praizdit/status/2077806369055346778) | 纯红底，一条黑牛腿踩住绿鸡毛，标题很小 | 只画“谁对谁做了什么” |
+| [东京马拉松 2027](https://x.com/StarKnight/status/2092556985199952168) | 上千个小圆点长成人潮，没有口号，赛事名老实放在底下 | 找到最小单位，重复到成形 |
+| [国誉 Campus 更新](https://x.com/Kishihide1218/status/2117817139260489877) | 只从笔记本里拿走几条横线，压在一只眼睛上 | 抽一条规则，不做模型 |
+| [Union 品牌](https://x.com/fattahzuni/status/2083898301892776429) | 一整幅深绿丛林画，橙色只给长颈鹿，字标是平的 | 炫在画里，强调色只点一处 |
+| [自学一年的机械海报](https://x.com/haonfest/status/2133993304320614666) | 一台机器画得极细，占高八成，两种字体，一个强调色 | 科技感来自机器的细节 |
+| [韩国版电影海报](https://x.com/lillys_08/status/2094759962631414196) | 方块字也能轻：细一点，改几笔弯钩，颜色从照片里取 | 中文标题不必是粗黑 |
+| [信息多却不乱](https://x.com/thingnld/status/2084256357415579992) | 东西很多，眯眼只有四块 | 数块数，不数件数 |
+
 ## 字和画面长在一起
+
+这一类难做，照着现成黑体贴材质会很土，先看上面那组。
 
 | 看哪一件 | 好在哪 | 能借的规则 |
 |---|---|---|
@@ -31,8 +46,12 @@
 
 这几页的完整提示词在[同一个画廊](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/)里点 Prompt 能看，共 76 件。
 
-## PPT
+## 答辩和 PPT
 
+- [足式机器人博士答辩](https://www.youtube.com/watch?v=04aXqKR2HSc)：1:56 那张总图，四块工作各一个颜色，直接画在机器狗身上；后面每页左边留一条小流程图，只亮当前格。模板普通，靠图和颜色对得上。
+- [MIT 答辩总结](https://mitcommlab.mit.edu/be/2026/02/25/defense-season-wrapped-what-makes-a-thesis-defense-great/)：开头的三格图，结尾再放一次，格子里换成真结果。
+- [给论文图和台上图各画一版](https://people.cs.gmu.edu/~gjstein/2020/1/talk-figures-are-different-paper-figures/)：机器人导航的路线对比，两张大图、同一个红圈、一个数。
+- [真人和 AI 的演示稿对照](https://x.com/contraben/status/2135468883750629704)：真人封面只有一张雾林照片和一行小字，AI 的都加了口号和边角小字。
 - [Mint Marker](https://skillry.dev/skills/bs-mint-marker-deck)：一幅横贯的线描，人都在干活，下面两个巨大的单词。封面只做一件事。
 - [Cobalt Serif](https://skillry.dev/skills/bs-cobalt-serif-marketing-deck)：深底，一轮蓝色的月相压在标题后面。形状简单，靠大和裁切。
 - 只看过封面，内页自己翻。这个站的 Slides 分类里有免费的，先看样子，不必装。

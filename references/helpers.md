@@ -144,6 +144,8 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 ## 平面、品牌、图表
 
 - 一次看几个风格方向，92 种带样张：alchaincyf/huashu-design（MIT）
+- 单色、双色的印刷感海报，参数写得最实：yanliudesign/mono-color-skill（许可自看，看 `SKILL.md`；它爱自造英文文案，要换成真的）
+- 图表画得细、只亮一处：larashero3-dotcom/lieflat-charts（非商用许可）
 - 海报一类的单张视觉：anthropics/skills（`skills/canvas-design/SKILL.md`）；图案、粒子、流场：同仓库 `skills/algorithmic-art/SKILL.md`，只借“规则加固定种子”，别用它的配色和模板
 - logo 的几何和测试图：kaankiziltug/logo-design-skill（MIT，`skills/logo-design/SKILL.md`）
 - 图表选形和配色：Claude Code 自带 dataviz；选图形的对照表：Financial-Times/chart-doctor（MIT）

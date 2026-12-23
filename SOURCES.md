@@ -18,6 +18,14 @@ mattpocock/skills 的 grilling（MIT）、obra/superpowers 的 brainstorming（M
 
 Pentagram 的 MIT Media Lab 案例、Bjango 光学调整公式、huashu-design（MIT）、impeccable。
 
+## defense.md
+
+读过或看过的都写在手册末尾。另外参考了：高校电气电子工程创新大赛的赛制文件和答辩提纲、全国大创年会评审标准、伯克利 EECS C106A 和伊利诺伊 ECE 445 的评分要求、普林斯顿和 RIT 的答辩建议。答辩视频是抽帧看的，没有从头听完。
+
+## transitions.md
+
+出处在手册末尾。“先治根”一节来自本 skill 一条短片的返工。
+
 ## dataviz.md
 
 Datawrapper 博客、FT Visual Vocabulary（MIT）、NN/g、Nigel Holmes 访谈。
@@ -38,6 +46,8 @@ Lucide 图标指南（ISC）、Material 图标网格（旧版）、Wikimedia Cod
 
 ## poster-print.md
 
+2026年12月重写，来自在 X 上对几十张高赞海报的逐张对照：@thingnld（数块数、换字体不动版式）、@yanliudreamer 的 mono-color skill（油墨和占比）、@midori_tatsuta（平面先行）、@kawai_design（字的禁忌）、@kimudesign（副标题和照片版式）、@soba_louis、@StarKnight 转发的实拍、@isaacdsign（大面积降饱和）。占比多为看图估的，当起点用。
+
 impeccable、taste-skill、canvas-design（Apache-2.0）、W3C clreq、404 Media 对 AI 传单的报道、国内印厂公开的制作须知。
 
 ## product-ui.md
@@ -51,6 +61,8 @@ Anthropic《Harness design for long-running application development》、Claude 
 ## slides-docs.md
 
 frontend-slides（MIT）、ppt-master（MIT）、Kami（MIT）、academic-pptx-skill（MIT）、Penn State 断言—证据研究、Butterick、微软无障碍文档、哈佛和南加大简历指引。guizang-ppt-skill（AGPL）只参考思路。
+
+封面、节奏表和数据页参考 @contraben 的真人稿对照、@op7418、@kumiko_shiraki、@yamachan_ai_log。
 
 “不像 AI 做的”一节参考 yoshitakagiii/natural-slides（MIT）和 @SuguruKun_ai 的 PPT 规则。
 
@@ -78,7 +90,7 @@ petergyang/no-ai-slop（MIT）、LifelongLazyLearner/qu-ai-wei（MIT）、Addy O
 
 ## gallery.md
 
-Art of the Title、AGI 作品档案、@MiaAI_lab 的 Claude Fable 5.2 HTML 画廊、Skillry。只写了观感和链接，没有收录图片。
+X 上的作品由研究用的代理逐张看过图。Art of the Title、AGI 作品档案、@MiaAI_lab 的 Claude Fable 5.2 HTML 画廊、Skillry。只写了观感和链接，没有收录图片。
 
 ## SKILL.md
 
