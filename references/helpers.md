@@ -15,6 +15,14 @@
 
 没写路径的，先看仓库首页的 `README.md`，它会说从哪读起。
 
+## 开工前问清楚
+
+平时用自己的 `ask.md` 就够。连做什么都没想好，或用户点名要盘问，再叫它们，只用一个：
+
+- 一次一问，边谈边给方案：obra/superpowers（MIT，`skills/brainstorming/SKILL.md`）
+- 把决定排成树，一轮轮问到没有疑问：mattpocock/skills（MIT，`skills/productivity/grilling/SKILL.md`）。本机装了中文改写版 `plan-grill` 就用那个
+- 这两个都在官方插件市场 anthropics/claude-plugins-official 里，要装从那里装
+
 ## 动画和视频
 
 **首选**
@@ -28,6 +36,8 @@
 | 大光标带路 | 同上 | `.claude/skills/oversized-cursor/SKILL.md` |
 | 产品宣传片，镜头配方多 | Vincentwei1021/video-shotcraft（Apache-2.0） | |
 | 用代码做音效 | Leonxlnx/earshot（MIT） | `skills/earshot/SKILL.md` |
+| 发布片，画面干净、转场利落 | Leonxlnx/cinetic（MIT） | `skills/cinetic-studio/SKILL.md`；怎么把片子搭起来看 `skills/cinetic/references/film-grammar.md` |
+| 先聊清楚再做，节奏讲得最透 | alchaincyf/huashu-motion（MIT，中文作者） | `skills/huashu-motion/SKILL.md`，节奏看 `skills/huashu-motion/references/rhythm.md` |
 
 **按样子找**
 
@@ -41,6 +51,10 @@
 - 讲解片：vincentsch/explainroo（MIT，`skills/explainroo/SKILL.md`，带配音）、Vincentwei1021/anything2explainer（黑底讲解）、Vincentwei1021/video-talkcraft（跟着口播走），后两个许可自看
 - 图表动起来：iart-ai/motion-skills（MIT，`skills/chart-animation/SKILL.md`）
 - 剪实拍和口播：browser-use/video-use（MIT）
+- 动作有戏，迪士尼原则落到帧数：vibe-motion/skills（没写许可，只读不抄，`disney-animation-rule-skill/SKILL.md`）
+- 按场合查十二原则，144 个小份，全但浅：dylantarre/animation-principles（MIT，讲故事的看 `skills/03-by-role-persona/filmmaker/SKILL.md`）
+- 一个形状从头变到尾，不剪：AbubakrChan/product-launch-motion（MIT，`SKILL.md`）
+- 用 Remotion 做，要具体数值：whaleyxbt/claude-motion（MIT，`.claude/skills/motion-design/SKILL.md`）
 - 基本功，时间和缓动：LottieFiles/motion-design-skill（MIT，`skills/motion-design/SKILL.md`）
 - 网页里几样东西一起动：emilkowalski/skills（MIT，`skills/choreograph/SKILL.md`）
 - 工具怎么写：greensock/gsap-skills（MIT，`skills/gsap-timeline/SKILL.md`）、remotion-dev/skills（没写许可，`skills/remotion-best-practices/SKILL.md`）
@@ -92,6 +106,7 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 | 从零做官网 | Leonxlnx/taste-skill（MIT，装了会带结束时自动检查的钩子） | `skills/taste-skill/SKILL.md` |
 | 换一种路子做新页面 | Nutlope/hallmark（MIT） | `skills/hallmark/SKILL.md` |
 
+- 卖东西的落地页，提问清单和文案值得看，版式规定太死，别照搬：elayadesign/ai-design-skills（MIT，`skills/landing-page-design/SKILL.md`）
 - 官方的前端审美：anthropics/skills（`skills/frontend-design/SKILL.md`）
 - 查交互漏了什么：vercel-labs/web-interface-guidelines（MIT，看 `README.md`）
 - 查行业惯例和配色：nextlevelbuilder/ui-ux-pro-max-skill（MIT）；看真实 App 截图：referodesign/refero_skill（MIT，要连它的服务）
@@ -117,6 +132,7 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 - 海报一类的单张视觉：anthropics/skills（`skills/canvas-design/SKILL.md`）；图案、粒子、流场：同仓库 `skills/algorithmic-art/SKILL.md`，只借“规则加固定种子”，别用它的配色和模板
 - logo 的几何和测试图：kaankiziltug/logo-design-skill（MIT，`skills/logo-design/SKILL.md`）
 - 图表选形和配色：Claude Code 自带 dataviz；选图形的对照表：Financial-Times/chart-doctor（MIT）
+- 流程图、架构图、关系图，要像杂志插图：cathrynlavery/diagram-design（MIT，`skills/diagram-design/SKILL.md`）；要能点、能讲的：tt-a1i/archify（Apache-2.0，看 `README.md`）
 - 反 AI 味的另一套技法：Melinda-Mel/anti-slop-design（MIT）；AI 界面常见毛病清单：GitHub gist birep 的 LLM UI Smells
 
 ## 字体和中文排印
