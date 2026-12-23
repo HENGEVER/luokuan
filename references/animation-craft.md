@@ -78,7 +78,3 @@
 - 轻的和重的，动起来一样吗？
 - 停下来的时候，还活着吗？
 - 角色为什么要这样动？换个心情，会不会不一样？
-
-## 出处
-
-John Lasseter《Principles of Traditional Animation Applied to 3D Computer Animation》，SIGGRAPH 1987，第 35–44 页：姿势、预备、剪影、跟随、分层、压扁拉长、曲线锁住、弧线、夸张、对称、心情这些都来自它；停几帧的意思那段，部分参考 SIGGRAPH 教育站的整理。vibe-motion/skills 的 disney-animation-rule-skill（没写许可，只参考思路），alchaincyf/huashu-motion 的节奏数据（MIT，2026年10月量的），Leonxlnx/cinetic 的故事五行（MIT），@Y0urDumble 的 2.5D 故事片流程。故事样片和色彩脚本是皮克斯公开讲过的做法，这里转自二手资料。

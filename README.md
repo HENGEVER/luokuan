@@ -16,6 +16,8 @@
 - **先有主意，后做样式**。每个大决定都要指到题材里一件具体的东西，换个名字就不成立。
 - **一样不变，其余放开**。不变的那样给主线，变的那些给惊喜。
 - **分三档劲头**。简历该安静，短片该炫，不拿一套“高级感”管所有东西。
+- **字也是设计**。`references/words.md` 管作品里的字写什么、摆在哪：让字长在画面里，不贴标签，不说 AI 腔。
+- **先看好的，再动手**。`references/gallery.md` 列了看过的真作品，每件写清好在哪、能借哪条规则。
 - **有一本招式菜单**。`references/moves.md` 收了好主意的例子和开场、换段、构图、画法的招，挑着用。
 - **动画讲究演**。`references/animation-craft.md` 把拉塞特 1987 年那篇论文和皮克斯的制片先后，写成了能对症查的手册。
 - **会找帮手**。`references/helpers.md` 记着哪件事哪个 skill 更拿手，需要时去调用；没装的先读再借，要装先问你。
@@ -71,7 +73,7 @@ git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 
 ## 参考与致谢
 
-规则用自己的话重写，没有复制这些项目的代码和模板。每份手册末尾写了具体出处。
+规则用自己的话重写，没有复制这些项目的代码和模板。每份手册的具体出处在 [SOURCES.md](SOURCES.md)。
 
 - Anthropic：frontend-design、canvas-design（Apache-2.0），《Harness design for long-running application development》，《Getting the most out of Opus 5.6》
 - pbakaus/impeccable（Apache-2.0）、Nutlope/hallmark（MIT）、Leonxlnx/taste-skill（MIT）、emilkowalski/skills（MIT）、alchaincyf/huashu-design（MIT）
@@ -79,6 +81,7 @@ git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 - zarazhangrui/frontend-slides（MIT）、hugohe3/ppt-master（MIT）、tw93/Kami（MIT）、Gabberflast/academic-pptx-skill（MIT）
 - obra/superpowers（MIT）、mattpocock/skills（MIT）、elayadesign/ai-design-skills（MIT）
 - John Lasseter《Principles of Traditional Animation Applied to 3D Computer Animation》（SIGGRAPH 1987）、alchaincyf/huashu-motion（MIT）、Leonxlnx/cinetic（MIT）
+- petergyang/no-ai-slop（MIT）、LifelongLazyLearner/qu-ai-wei（MIT）、yoshitakagiii/natural-slides（MIT）
 - LottieFiles/motion-design-skill（MIT）、heygen-com/hyperframes（Apache-2.0）、scenario-labs/skills（MIT）
 - W3C《中文排版需求》、WCAG 2.2、Apple HIG、Datawrapper 博客、NN/g、Butterick《Practical Typography》
 

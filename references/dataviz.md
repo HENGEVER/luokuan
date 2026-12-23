@@ -35,7 +35,3 @@
 ## 检查
 
 盖住标题看图，说得出结论；转灰度还分得清；手机宽度下字不小于 12px；拿三个数回原始表核对。
-
-## 出处
-
-Datawrapper 博客、FT Visual Vocabulary（MIT）、NN/g、Nigel Holmes 访谈。

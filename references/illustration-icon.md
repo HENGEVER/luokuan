@@ -24,7 +24,3 @@
 - 出图后校掉偏黄，降一点饱和。逐处放大查手、倒影、重复纹理、文字、物理常识。
 - 图里的字一律后期排。产品本身用真照片。
 - 需要标注 AI 生成的场合照实标。
-
-## 出处
-
-Lucide 图标指南（ISC）、Material 图标网格（旧版）、Wikimedia Codex、GitLab Pajamas、taste-skill（MIT）。

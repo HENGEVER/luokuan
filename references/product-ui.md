@@ -68,7 +68,3 @@
 
 - 先列玩家此刻必须知道的，其余藏到一步之外。再问能不能放进世界里：血量在装备上，路线在地面上。
 - 1080p 下，主机文字至少 26px，电脑至少 18px，能放大到两倍。对比度按最不利的背景量。
-
-## 出处
-
-impeccable、Vercel 指南、Linear 改版记录、Apple HIG、Android 无障碍帮助、WCAG 2.2、Radix Colors、NN/g、Carbon、微信小程序设计指南、Xbox 无障碍指南（存档版）。

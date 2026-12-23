@@ -23,6 +23,14 @@
 - 把决定排成树，一轮轮问到没有疑问：mattpocock/skills（MIT，`skills/productivity/grilling/SKILL.md`）。本机装了中文改写版 `plan-grill` 就用那个
 - 这两个都在官方插件市场 anthropics/claude-plugins-official 里，要装从那里装
 
+## 文字
+
+平时用自己的 `words.md`。整篇文章、口播稿要去 AI 腔，再叫它们：
+
+- 中文改稿，分得最细，会护住原意和说话人的口气：LifelongLazyLearner/qu-ai-wei（MIT，`SKILL.md`，句式清单在 `references/pattern-catalog.md`）
+- 英文：petergyang/no-ai-slop（MIT，`skills/no-ai-slop/SKILL.md`）
+- 字动起来的几种入场和代码：iart-ai/kinetic-typography-skills（MIT，`skills/kinetic-typography/SKILL.md`）
+
 ## 动画和视频
 
 **首选**
@@ -45,9 +53,15 @@
 - 大字跟着节奏动、手绘动画：tuzhechen2005/opus-video-skills（许可自看，`skills/kinetic-reel/SKILL.md`、`skills/painted-animation/SKILL.md`）
 - 水彩笔触的手绘卡通：JohnHeibel/ClaudeAnimationBase（MIT，看 `README.md`）
 - 平面角色走进三维世界的小故事：mromidev/claude-animated-shorts（MIT）
+- 名画和美术史的画风，几十种，画面几乎不动的片子会被它自己退回：alchaincyf/huashu-art-motion（MIT，中文，`SKILL.md`）
+- 立体纸艺，像翻开的立体书：xikhar/papercraft（MIT，`skills/papercraft/SKILL.md`）
+- 代码手绘，32 种画法带配乐：alexgreensh/anidoodle（Apache-2.0，看 `README.zh-CN.md`，出片要另装它的引擎）
+- 细墨线的小人和街景：JDhruv14/line-art-animation（MIT，`skills/line-art-animation/SKILL.md`）
+- 日式动画的打击特效，做成了网页按钮：finktheartist/sakuga-vfx（MIT，看 `README.md`）
 
 **按活找**
 
+- 给店铺和公司做短广告，挑错流程讲得最狠：echris6/motion-video-kit（MIT，`business-motion-film/references/gauntlet.md`、`business-motion-film/references/quality-bar.md`）
 - 讲解片：vincentsch/explainroo（MIT，`skills/explainroo/SKILL.md`，带配音）、Vincentwei1021/anything2explainer（黑底讲解）、Vincentwei1021/video-talkcraft（跟着口播走），后两个许可自看
 - 图表动起来：iart-ai/motion-skills（MIT，`skills/chart-animation/SKILL.md`）
 - 剪实拍和口播：browser-use/video-use（MIT）
@@ -78,7 +92,6 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 **照设定图做自己的角色**
 
 - 首选，二次元，样图很精致：Somiona/OpenVibeModel（MIT，中文；先读 `skills/ovm-core/SKILL.md`，脸看 `skills/ovm-head-face/SKILL.md`，身体衣服看 `skills/ovm-body-wardrobe/SKILL.md`）。样例角色非商用，不能当底模
-- 三维卡通人，一轮轮和参考图对着改：stevenke1981/blender-character-decision-loop（没写许可，要用外部生成服务，说明看 `README.md`）
 - 粗壮的游戏小人，一路到动画：luccacerfz/character-factory-skills（MIT）
 - 单项手艺：EL4CTEO/blender-skills 里的 `blender-sculpting`、`blender-hair-grooming`、`blender-clothing`、`blender-facial-shapekeys`、`blender-character-rigging`，都在 `skills/` 下
 - 研究向的总目录：weihaox/awesome-digital-human（MIT）
@@ -92,8 +105,7 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 | Blender 做片，带真脚本 | mromidev/claude-blender-skills（MIT） | `skills/blender-film/SKILL.md` |
 
 - 能转能拆的机器剖面图：wheresryan22/anatomy（MIT）
-- Blender 按题材找：arjun988/blender-skills（MIT）；流程分得细：RobLe3/cc-blender-skill（MIT）；黏土定格：angrypenguinpng/blender-claymation-skill（MIT）；循环镜头：amirmushichge/blender-cinematic-loops（没写许可）；雕刻和绑定：edemaistre/blender-expert-skills（没写许可）
-- three.js 基础用法：CloudAI-X/threejs-skills（MIT）
+- Blender 按题材找：arjun988/blender-skills（MIT）；流程分得细：RobLe3/cc-blender-skill（MIT）；黏土定格：angrypenguinpng/blender-claymation-skill（MIT）
 - 游戏画面和引擎：gamedev-skills/awesome-gamedev-agent-skills（Apache-2.0，`router/SKILL.md`）
 - 让 AI 操作开着的 Blender：ahujasid/mcp-for-blender（GPL-3.0，是连接工具，要装）
 - 用生成模型出图、视频、三维：scenario-labs/skills（MIT，要账号，会花钱）
@@ -106,6 +118,8 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 | 从零做官网 | Leonxlnx/taste-skill（MIT，装了会带结束时自动检查的钩子） | `skills/taste-skill/SKILL.md` |
 | 换一种路子做新页面 | Nutlope/hallmark（MIT） | `skills/hallmark/SKILL.md` |
 
+- 会随滚动演一段的网站，带几个真站的完整做法：scrolltide/ai-studio-skill（许可自看，`skills/scrolltide-ai-studio/SKILL.md`，好几个要靠生图）
+- 给现成界面去掉 AI 味，一层一层改：heydamir/unslop（CC-BY-4.0，要署名，`skills/unslop/SKILL.md`）
 - 卖东西的落地页，提问清单和文案值得看，版式规定太死，别照搬：elayadesign/ai-design-skills（MIT，`skills/landing-page-design/SKILL.md`）
 - 官方的前端审美：anthropics/skills（`skills/frontend-design/SKILL.md`）
 - 查交互漏了什么：vercel-labs/web-interface-guidelines（MIT，看 `README.md`）
@@ -123,6 +137,7 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 | 答辩、组会 | Gabberflast/academic-pptx-skill（MIT） | |
 | 简历、一页纸、白皮书 | tw93/Kami（MIT） | `skills/kami/SKILL.md` |
 
+- 不像 AI 做的资料型 PPT，二十种关系图的画法讲得最细：yoshitakagiii/natural-slides（MIT，日文，`skills/natural-slides/SKILL.md`）
 - 咨询公司那种版式：likaku/Mck-ppt-design-skill（Apache-2.0）、carnot-tech/jinba-consulting-pptx-skill（许可自看，日文）
 - 照着参考图做成 PPT：forguse/ref-to-pptx-skill（MIT）
 
