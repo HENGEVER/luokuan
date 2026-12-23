@@ -16,7 +16,7 @@ mattpocock/skills 的 grilling（MIT）、obra/superpowers 的 brainstorming（M
 
 ## brand.md
 
-Pentagram 的 MIT Media Lab 案例、Bjango 光学调整公式、huashu-design（MIT）、impeccable。
+Pentagram 的 MIT Media Lab 案例、Bjango 光学调整公式、huashu-design（MIT）、impeccable。构造和必测参考 kaankiziltug/logo-design-skill（MIT）。
 
 ## defense.md
 

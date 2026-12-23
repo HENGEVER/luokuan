@@ -70,7 +70,7 @@
 - 一个形状从头变到尾，不剪：AbubakrChan/product-launch-motion（MIT，`SKILL.md`）
 - 用 Remotion 做，要具体数值：whaleyxbt/claude-motion（MIT，`.claude/skills/motion-design/SKILL.md`）
 - 基本功，时间和缓动：LottieFiles/motion-design-skill（MIT，`skills/motion-design/SKILL.md`）
-- 网页里几样东西一起动：emilkowalski/skills（MIT，`skills/choreograph/SKILL.md`）
+- 网页里几样东西一起动：emilkowalski/skills（MIT，`skills/choreograph/SKILL.md`）；同仓库 `skills/learn-taste/SKILL.md` 讲怎么把纠正记成口味，`skills/ui-research/SKILL.md` 讲怎么找参考
 - 工具怎么写：greensock/gsap-skills（MIT，`skills/gsap-timeline/SKILL.md`）、remotion-dev/skills（没写许可，`skills/remotion-best-practices/SKILL.md`）
 - 整条制作流水线：OpenMontageInc/OpenMontage（AGPL-3.0）
 - 还不够，去总目录翻：zhuyansen/awesome-claude-video-skills（看 `README.md`，有实测排名）
@@ -114,8 +114,8 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 
 | 要做的事 | 找谁 | 路径 |
 |---|---|---|
-| 点评、打磨、加强已有页面 | pbakaus/impeccable（Apache-2.0） | `.claude/skills/impeccable/SKILL.md` |
-| 从零做官网 | Leonxlnx/taste-skill（MIT，装了会带结束时自动检查的钩子） | `skills/taste-skill/SKILL.md` |
+| 点评、打磨、加强已有页面 | pbakaus/impeccable（Apache-2.0） | `.claude/skills/impeccable/SKILL.md`；选题避俗看 `.claude/skills/impeccable/reference/new-work-world.md`，嫌平看同目录 `bolder.md` |
+| 从零做官网 | Leonxlnx/taste-skill（MIT，装了会带结束时自动检查的钩子） | `skills/taste-skill/SKILL.md`；照片怎么裁、怎么成组看 `skills/taste-skill/subskills/image-direction/SKILL.md` |
 | 换一种路子做新页面 | Nutlope/hallmark（MIT） | `skills/hallmark/SKILL.md` |
 
 - 会随滚动演一段的网站，带几个真站的完整做法：scrolltide/ai-studio-skill（许可自看，`skills/scrolltide-ai-studio/SKILL.md`，好几个要靠生图）
@@ -131,20 +131,23 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 
 | 要做的事 | 找谁 | 路径 |
 |---|---|---|
-| 能改的 .pptx | 官方 pptx；要原生动画和图表找 hugohe3/ppt-master（MIT） | `skills/ppt-master/SKILL.md` |
+| 能改的 .pptx | 官方 pptx；要原生动画和图表找 hugohe3/ppt-master（MIT） | `skills/ppt-master/SKILL.md`；图和字怎么摆，约 90 种：`skills/ppt-master/references/image-layout-patterns.md` |
 | 网页演示，翻页有动画 | zarazhangrui/frontend-slides（MIT） | |
 | 杂志风、瑞士风网页 PPT | op7418/guizang-ppt-skill（AGPL-3.0） | |
 | 答辩、组会 | Gabberflast/academic-pptx-skill（MIT） | |
 | 简历、一页纸、白皮书 | tw93/Kami（MIT） | `skills/kami/SKILL.md` |
 
 - 不像 AI 做的资料型 PPT，二十种关系图的画法讲得最细：yoshitakagiii/natural-slides（MIT，日文，`skills/natural-slides/SKILL.md`）
-- 咨询公司那种版式：likaku/Mck-ppt-design-skill（Apache-2.0）、carnot-tech/jinba-consulting-pptx-skill（许可自看，日文）
+- 咨询公司那种版式：likaku/Mck-ppt-design-skill（Apache-2.0）、carnot-tech/jinba-consulting-pptx-skill（非商用许可，日文；论证页和表格页讲得细，默认会在末页写它自己的署名，要去掉）
+- 成套的单色线描小图，不用生图：batuhankarasakal/Skills（MIT，`skills/line-illustrations/SKILL.md`）
+- 按版式查一页能放几条几字：zhouwei713/luobo-ppt（MIT，`references/layouts.md`），借检查法，不借样子
 - 照着参考图做成 PPT：forguse/ref-to-pptx-skill（MIT）
 
 ## 平面、品牌、图表
 
 - 一次看几个风格方向，92 种带样张：alchaincyf/huashu-design（MIT）
-- 单色、双色的印刷感海报，参数写得最实：yanliudesign/mono-color-skill（许可自看，看 `SKILL.md`；它爱自造英文文案，要换成真的）
+- 单色、双色的印刷感海报，参数写得最实：yanliudesign/mono-color-skill（代码和说明 MIT，`examples/` 里的图不能用；看 `SKILL.md`；它爱自造英文文案，要换成真的）
+- 换一副海报骨架，36 种：VaneAi888/vane-gpt-image-skills（MIT，`skills/vane-cinematic-poster/references/layouts.md`）。只借位置关系，样图做旧和金属字很多，别学
 - 图表画得细、只亮一处：larashero3-dotcom/lieflat-charts（非商用许可）
 - 海报一类的单张视觉：anthropics/skills（`skills/canvas-design/SKILL.md`）；图案、粒子、流场：同仓库 `skills/algorithmic-art/SKILL.md`，只借“规则加固定种子”，别用它的配色和模板
 - logo 的几何和测试图：kaankiziltug/logo-design-skill（MIT，`skills/logo-design/SKILL.md`）
