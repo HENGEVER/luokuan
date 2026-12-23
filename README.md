@@ -15,6 +15,7 @@
 - **先有主意，后做样式**。每个大决定都要指到题材里一件具体的东西，换个名字就不成立。
 - **一样不变，其余放开**。不变的那样给主线，变的那些给惊喜。
 - **分三档劲头**。简历该安静，短片该炫，不拿一套“高级感”管所有东西。
+- **有一本招式菜单**。`references/moves.md` 收了好主意的例子和开场、换段、构图、画法的招，挑着用。
 - **会找帮手**。`references/helpers.md` 记着哪件事哪个 skill 更拿手，需要时去调用；没装的先读再借，要装先问你。
 - **清单放在最后用**。只列禁令，模型会躲进下一种套路，用了本 skill 也会长出自己的套路，所以 `anti-ai.md` 里连它自己的老毛病也记着。
 - **中文优先**。断行、标点、字距、行长都按中文写。
@@ -40,6 +41,7 @@ git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 | 工具 | 做什么 | 需要 |
 |---|---|---|
 | `scripts/look.mjs` | 给网页截图，查溢出、重叠、对比度、小字、模板零件、控制台报错 | Node 22+，Chrome 或 Edge |
+| `scripts/render.mjs` | 把带 `window.seek(秒)` 的网页逐帧截下来，直接出 MP4 | Node 22+，Chrome 或 Edge，ffmpeg |
 | `scripts/film.py` | 查视频规格、冻帧、黑帧、切点、响度，导出接触表和切点帧条 | Python 3，ffmpeg |
 | `scripts/palette.py` | 从图片取色，算对比度 | Python 3，取色要 Pillow |
 | `scripts/thumbs.py` | 一张图里看缩略图、灰度、眯眼、剪影 | Python 3，Pillow |
