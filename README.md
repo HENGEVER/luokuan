@@ -1,8 +1,10 @@
-# 一眼真 · yiyan-zhen
+# 落款 · luokuan
 
-一个给 Claude Code 等 AI 助手用的设计 skill。目标是让做出来的东西一眼看出“这是专门为这件事做的”，并且让人想继续看。
+一个给 Claude Code 等 AI 助手用的设计 skill。画完敢签上自己的名，才算做完：一眼看得出“这是专门为这件事做的”，并且让人想继续看。
 
-*A design skill for AI agents (written in Chinese): web, UI, slides, posters, branding, social, charts, illustration, motion and 3D. It asks for a concrete source behind every major choice, spends boldness in one place, and trusts only rendered output.*
+原名“一眼真”（yiyan-zhen）。
+
+*A design skill for AI agents (written in Chinese): web, UI, slides, posters, branding, social, charts, illustration, motion and 3D. It starts from one idea, keeps one thing fixed while everything else is free to change, calls in other skills for craft, and trusts only rendered output.*
 
 ## 管什么
 
@@ -10,7 +12,15 @@
 
 ## 和别的设计 skill 有什么不同
 
-- **先找出处，后做样式**。每个大决定都要指到题材里一件具体的东西，换个名字就不成立。
+- **先问清楚，再动手**。`references/ask.md` 按返工的代价排队问，每题带推荐，说回去、点头才做；小改和“直接做”不问。
+- **先有主意，后做样式**。每个大决定都要指到题材里一件具体的东西，换个名字就不成立。
+- **一样不变，其余放开**。不变的那样给主线，变的那些给惊喜。
+- **分三档劲头**。简历该安静，短片该炫，不拿一套“高级感”管所有东西。
+- **字也是设计**。`references/words.md` 管作品里的字写什么、摆在哪：让字长在画面里，不贴标签，不说 AI 腔。
+- **先看好的，再动手**。`references/gallery.md` 列了看过的真作品，每件写清好在哪、能借哪条规则。
+- **有一本招式菜单**。`references/moves.md` 收了好主意的例子和开场、换段、构图、画法的招，挑着用。
+- **动画讲究演**。`references/animation-craft.md` 把拉塞特 1987 年那篇论文和皮克斯的制片先后，写成了能对症查的手册。
+- **会找帮手**。`references/helpers.md` 记着哪件事哪个 skill 更拿手，需要时去调用；没装的先读再借，要装先问你。
 - **清单放在最后用**。只列禁令，模型会躲进下一种套路，用了本 skill 也会长出自己的套路，所以 `anti-ai.md` 里连它自己的老毛病也记着。
 - **中文优先**。断行、标点、字距、行长都按中文写。
 - **看得见的检查**。几个小工具负责截图、抽帧、对比度、溢出、灰度、冻帧和响度。
@@ -19,22 +29,23 @@
 ## 安装
 
 ```powershell
-git clone https://github.com/HENGEVER/yiyan-zhen.git "$env:USERPROFILE\.claude\skills\yiyan-zhen"
+git clone https://github.com/HENGEVER/luokuan.git "$env:USERPROFILE\.claude\skills\luokuan"
 ```
 
 macOS 和 Linux：
 
 ```bash
-git clone https://github.com/HENGEVER/yiyan-zhen.git ~/.claude/skills/yiyan-zhen
+git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 ```
 
-装好后，让 Claude 做任何视觉成品时会自动用上，也可以直接输入 `/yiyan-zhen`。
+装好后，让 Claude 做任何视觉成品时会自动用上，也可以直接输入 `/luokuan`。
 
 ## 工具
 
 | 工具 | 做什么 | 需要 |
 |---|---|---|
 | `scripts/look.mjs` | 给网页截图，查溢出、重叠、对比度、小字、模板零件、控制台报错 | Node 22+，Chrome 或 Edge |
+| `scripts/render.mjs` | 把带 `window.seek(秒)` 的网页逐帧截下来，直接出 MP4 | Node 22+，Chrome 或 Edge，ffmpeg |
 | `scripts/film.py` | 查视频规格、冻帧、黑帧、切点、响度，导出接触表和切点帧条 | Python 3，ffmpeg |
 | `scripts/palette.py` | 从图片取色，算对比度 | Python 3，取色要 Pillow |
 | `scripts/thumbs.py` | 一张图里看缩略图、灰度、眯眼、剪影 | Python 3，Pillow |
@@ -46,7 +57,7 @@ git clone https://github.com/HENGEVER/yiyan-zhen.git ~/.claude/skills/yiyan-zhen
 
 ## 实测过什么
 
-同一道题，一个新代理带着本 skill 做，另一个不带，再请没看过过程的新代理匿名盲评。
+下面三轮测的是改名前的版本，现在这版改动很大，还没有重新比过。同一道题，一个新代理带着 skill 做，另一个不带，再请没看过过程的新代理匿名盲评。
 
 | 轮 | 题目 | 结果 |
 |---|---|---|
@@ -62,12 +73,15 @@ git clone https://github.com/HENGEVER/yiyan-zhen.git ~/.claude/skills/yiyan-zhen
 
 ## 参考与致谢
 
-规则用自己的话重写，没有复制这些项目的代码和模板。每份手册末尾写了具体出处。
+规则用自己的话重写，没有复制这些项目的代码和模板。每份手册的具体出处在 [SOURCES.md](SOURCES.md)。
 
 - Anthropic：frontend-design、canvas-design（Apache-2.0），《Harness design for long-running application development》，《Getting the most out of Opus 5.6》
 - pbakaus/impeccable（Apache-2.0）、Nutlope/hallmark（MIT）、Leonxlnx/taste-skill（MIT）、emilkowalski/skills（MIT）、alchaincyf/huashu-design（MIT）
 - vercel-labs/web-interface-guidelines（MIT）、google-labs-code/design.md（Apache-2.0）
 - zarazhangrui/frontend-slides（MIT）、hugohe3/ppt-master（MIT）、tw93/Kami（MIT）、Gabberflast/academic-pptx-skill（MIT）
+- obra/superpowers（MIT）、mattpocock/skills（MIT）、elayadesign/ai-design-skills（MIT）
+- John Lasseter《Principles of Traditional Animation Applied to 3D Computer Animation》（SIGGRAPH 1987）、alchaincyf/huashu-motion（MIT）、Leonxlnx/cinetic（MIT）
+- petergyang/no-ai-slop（MIT）、LifelongLazyLearner/qu-ai-wei（MIT）、yoshitakagiii/natural-slides（MIT）
 - LottieFiles/motion-design-skill（MIT）、heygen-com/hyperframes（Apache-2.0）、scenario-labs/skills（MIT）
 - W3C《中文排版需求》、WCAG 2.2、Apple HIG、Datawrapper 博客、NN/g、Butterick《Practical Typography》
 
