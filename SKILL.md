@@ -68,6 +68,7 @@ description: Use when making or revising anything visual that people will look a
 | 画面里有字，几乎都算 | `words.md`，要不要写、写什么、摆在哪 |
 | 选字体、断行、配色 | `type-color.md` |
 | 缺参考 | `gallery.md`，看过的样例、好在哪、去哪找 |
+| 做短片、动画，或想看用户点过头的成品为什么成 | `cases.md`，做成的案例 |
 | 缺灵感、嫌平、要炫 | `moves.md`，一本招式菜单 |
 | 画面里有人物 | `three-d.md` 的“人物”，模型去 `helpers.md` 找 |
 | 某一步卡住，想找更拿手的 skill | `helpers.md` |
