@@ -54,7 +54,9 @@
 - [真人和 AI 的演示稿对照](https://x.com/contraben/status/2135468883750629704)：真人封面只有一张雾林照片和一行小字，AI 的都加了口号和边角小字。
 - [Mint Marker](https://skillry.dev/skills/bs-mint-marker-deck)：一幅横贯的线描，人都在干活，下面两个巨大的单词。封面只做一件事。
 - [Cobalt Serif](https://skillry.dev/skills/bs-cobalt-serif-marketing-deck)：深底，一轮蓝色的月相压在标题后面。形状简单，靠大和裁切。
-- 只看过封面，内页自己翻。这个站的 Slides 分类里有免费的，先看样子，不必装。
+- [SpaceX 模板](https://www.behance.net/gallery/118980281)：黑底，真东西在发光，图解直接画在黑里，不加框。
+- 车企发布会：[猛士](https://www.zcool.com.cn/work/ZNjkwNTEzNjg=.html)、[本田摩托](https://www.zcool.com.cn/work/ZNzA0NDc4MDA=.html)、[蔚来](https://www.zcool.com.cn/work/ZNzI4MzQ2MjQ=.html)。主角只有一辆车，拍得很大，每页换一处光和景，要讲的零件在车上点亮，字又少又轻。技术答辩可以照这个拍自己的东西。
+- Mint Marker 和 Cobalt Serif 只看过封面，内页自己翻。Skillry 的 Slides 分类里有免费的，先看样子，不必装。
 
 ## 自己接着找
 
