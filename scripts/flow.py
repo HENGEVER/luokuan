@@ -41,6 +41,8 @@ from pathlib import Path
 # PPT 的底线，字号按 13.33 英寸宽算
 正文下限 = {"答辩": 24, "PPT": 14}
 标签下限 = {"答辩": 14, "PPT": 10}
+注脚 = {"答辩": 18, "PPT": 12}         # 不大于这个字号的算出处、条件、代码，不按正文要求
+等宽字 = re.compile(r"mono|consol|courier|cascadia", re.I)
 每页字上限 = {"答辩": 120, "PPT": 220}
 
 
@@ -117,11 +119,13 @@ def 量幻灯(数, 类):
         短 = re.sub(r"\s+", " ", r["text"]).strip()[:16]
         处 = f"第 {r['page']} 页“{短}”"
         小 = r["min"] * 倍
-        页字[r["page"]] = 页字.get(r["page"], 0) + len(re.sub(r"\s", "", r["text"]))
+        代码 = bool(等宽字.search(r["font"] or ""))
+        if not 代码:
+            页字[r["page"]] = 页字.get(r["page"], 0) + len(re.sub(r"\s", "", r["text"]))
         字体.add(r["fontCJK"] if re.search(r"[\u4e00-\u9fff]", r["text"]) else r["font"])
         if 小 < 标签下限[类]:
             报.append(f"字太小：{处} {小:.0f}pt")
-        elif 小 < 正文下限[类] and len(短) > 14:
+        elif 注脚[类] < 小 < 正文下限[类] and len(短) > 14 and not 代码:
             报.append(f"整句话偏小：{处} {小:.0f}pt，正文至少 {正文下限[类]}pt")
         if r["kind"] == "text" and (r["th"] > r["h"] + 4 or r["tw"] > r["w"] + 4):
             报.append(f"字超出文本框：{处}")
@@ -136,6 +140,21 @@ def 量幻灯(数, 类):
     if 类 == "答辩" and 空:
         报.append(f"没有讲稿备注：第 {'、'.join(空)} 页")
     return 报
+
+
+def 总览(目录):
+    """几份 PPT 并排成一张图，一行一份，给用户挑"""
+    from PIL import Image
+    行 = [sorted((目录 / "看" / f.stem).glob("p[0-9]*.png")) for f in 成品们(目录) if f.suffix.lower() == ".pptx"]
+    行 = [r for r in 行 if r]
+    if len(行) < 2:
+        return
+    宽, 高 = 640, 360
+    板 = Image.new("RGB", (max(map(len, 行)) * (宽 + 16) + 16, len(行) * (高 + 40) + 40), (236, 237, 238))
+    for y, 一行 in enumerate(行):
+        for x, f in enumerate(一行):
+            板.paste(Image.open(f).convert("RGB").resize((宽, 高)), (16 + x * (宽 + 16), 40 + y * (高 + 40)))
+    板.save(目录 / "看" / "并排.png")
 
 
 def 查幻灯(文件, 出, 类):
@@ -176,6 +195,7 @@ def 检查(目录, 指定, 页数):
             shutil.rmtree(出)       # 只清这一件上次的检查图
         出.mkdir(parents=True)
         文.append(f"\n## {f.name}\n\n图在 `{出}`\n\n" + "\n".join(f"- {x}" for x in 查一件(f, 出, 类, 页数) if x.strip()))
+    总览(目录)
     (目录 / "看" / "报告.md").write_text("\n".join(文) + "\n", encoding="utf8")
     print("\n".join(文))
 

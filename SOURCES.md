@@ -34,7 +34,7 @@ Datawrapper 博客、FT Visual Vocabulary（MIT）、NN/g、Nigel Holmes 访谈�
 
 ## illustration-icon.md
 
-生图一节 2026年12月24日重写，参考 Codex 自带的 imagegen 说明，加上一次实测：两张图，约两分钟。
+生图一节 2026年12月24日重写，参考 Codex 自带的 imagegen 说明，加上两次实测。“雨夜空路”一条来自评审代理，不是用户说的。
 
 Lucide 图标指南（ISC）、Material 图标网格（旧版）、Wikimedia Codex、GitLab Pajamas、taste-skill（MIT）。
 
