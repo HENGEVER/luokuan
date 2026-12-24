@@ -55,10 +55,18 @@
 - [Mint Marker](https://skillry.dev/skills/bs-mint-marker-deck)：一幅横贯的线描，人都在干活，下面两个巨大的单词。封面只做一件事。
 - [Cobalt Serif](https://skillry.dev/skills/bs-cobalt-serif-marketing-deck)：深底，一轮蓝色的月相压在标题后面。形状简单，靠大和裁切。
 - [SpaceX 模板](https://www.behance.net/gallery/118980281)：黑底，真东西在发光，图解直接画在黑里，不加框。
-- 车企发布会：[猛士](https://www.zcool.com.cn/work/ZNjkwNTEzNjg=.html)、[本田摩托](https://www.zcool.com.cn/work/ZNzA0NDc4MDA=.html)、[蔚来](https://www.zcool.com.cn/work/ZNzI4MzQ2MjQ=.html)。主角只有一辆车，拍得很大，每页换一处光和景，要讲的零件在车上点亮，字又少又轻。技术答辩可以照这个拍自己的东西。
+- 车企发布会：[猛士](https://www.zcool.com.cn/work/ZNjkwNTEzNjg=.html)、[本田摩托](https://www.zcool.com.cn/work/ZNzA0NDc4MDA=.html)、[蔚来](https://www.zcool.com.cn/work/ZNzI4MzQ2MjQ=.html)。真车拍得很大，字又少又轻。产品片和海报可以看；答辩别学，照着渲染一辆假车被否过。
+- [CRDTs: The Hard Parts](https://speakerdeck.com/ept/crdts-the-hard-parts)：全篇手写。第 6 到 17 页，同一张图在原位长，先只有左上角两小格，一页多一步。红是甲、蓝是乙，从头到尾不变。
+- [自己造机器人](https://speakerdeck.com/inza/how-you-can-build-a-robot-dr-strangelove-would-approve-672fb34f-26d8-4f29-b07d-ba956aeb8742)：实拍小车连着八页停在右边不动，左边清单一页长一行，连缺点也列。学生做得到。
+- [业余机器人队的进展汇报](https://speakerdeck.com/yuuuuuuki/tsukuba-charenji-2026-shinchoku-houkokukai-ver2-1)：版面不好看，材料有人味。外壳安全那页，两个红圈圈住会夹手的地方，红线连到说明。只学这一页的讲法。
+- [Illustrating Geometry](https://www.cs.cmu.edu/~kmcrane/Projects/Other/IllustratingGeometry.pdf)：只有淡紫加黑。外轮廓最粗，网格最细，挡住的线用虚线。技术图怎么画细，看这份。
+- [讲科学图的一场演讲](https://style.org/ku/)：先放论文原图，下一页放改过的，图例去掉，名字直接写在线旁边。
+- [How GitHub Uses GitHub](https://speakerdeck.com/holman/how-github-uses-github-to-build-github)：字的大小落差极大，一页三个词撑满，下一页一行小字。年代久，学节奏，不学皮。
+- [特斯拉 2022 年 AI Day 讲路径规划](https://www.youtube.com/watch?v=ODSJsviD_SU&t=3980s)：先放真的车载画面，再叠它自己理解的路口，候选路线一层层亮起来。暗底上每条亮线都是数据，不是气氛。
 - Mint Marker 和 Cobalt Serif 只看过封面，内页自己翻。Skillry 的 Slides 分类里有免费的，先看样子，不必装。
 
 ## 自己接着找
 
+- 演示稿：speakerdeck.com 能翻到每一页，用题目的英文或日文搜；deck.gallery 收公司的稿子，免费只看前几页。没找到能看清画面的国内获奖答辩稿。
 - 片头：artofthetitle.com，按设计师找。平面：a-g-i.org。网页：awwwards.com、land-book.com。App 截图：mobbin.com。杂图：pinterest.com、cosmos.so、savee.com。后面这几个是设计师常推荐的，没有逐个核对。
 - 用户有喜欢的，永远先看用户的。看到用户说“这个好”，把它好在哪一条记进 `taste.md`。

@@ -140,8 +140,10 @@ VRM 进 Blender 用 saturday06/VRM-Addon-for-Blender（MIT）。
 - 不像 AI 做的资料型 PPT，二十种关系图的画法讲得最细：yoshitakagiii/natural-slides（MIT，日文，`skills/natural-slides/SKILL.md`）
 - 咨询公司那种版式：likaku/Mck-ppt-design-skill（Apache-2.0）、carnot-tech/jinba-consulting-pptx-skill（非商用许可，日文；论证页和表格页讲得细，默认会在末页写它自己的署名，要去掉）
 - 成套的单色线描小图，不用生图：batuhankarasakal/Skills（MIT，`skills/line-illustrations/SKILL.md`）
+- 讲原理的图怎么选形状、怎么一页页长出来：minorun365/minorun-marp-skill（Apache-2.0，日文，`skills/minorun-marp/SKILL.md`）
+- 先做最难的三页、主角页比几种骨架：addsumtech/slides_maker（MIT，`skills/slide-maker/SKILL.md`）
 - 按版式查一页能放几条几字：zhouwei713/luobo-ppt（MIT，`references/layouts.md`），借检查法，不借样子
-- 照着参考图做成 PPT：forguse/ref-to-pptx-skill（MIT）
+- 照着参考图做成 PPT：forguse/ref-to-pptx-skill（MIT，怎么从参考里写出能查的判据看 `references/style-fidelity.md`）
 
 ## 平面、品牌、图表
 

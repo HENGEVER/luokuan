@@ -20,7 +20,9 @@ Pentagram 的 MIT Media Lab 案例、Bjango 光学调整公式、huashu-design�
 
 ## defense.md
 
-读过或看过的都写在手册末尾。另外参考了：高校电气电子工程创新大赛的赛制文件和答辩提纲、全国大创年会评审标准、伯克利 EECS C106A 和伊利诺伊 ECE 445 的评分要求、普林斯顿和 RIT 的答辩建议。答辩视频是抽帧看的，没有从头听完。
+Péter Fankhauser 博士答辩（总图）；Kayvon Fatahalian《Tips for Giving Clear Talks》；普渡大学 ECE 477 评分说明；MIT 生物工程沟通实验室的答辩总结；RoboMaster 技术答辩和大创答辩实录；高校电气电子工程创新大赛的赛制文件；伯克利 EECS C106A 和伊利诺伊 ECE 445 的评分要求；普林斯顿和 RIT 的答辩建议。答辩视频是抽帧看的，没有从头听完。
+
+2026年12月24日重写。“讲一趟”和“同一张图连着长几页”来自对照真人稿：Martin Kleppmann、Tomáš Jukin、Jonathan Corum 的演讲，Antonio Loquercio 和 Maria Bauza 的机器人博士答辩。他们确实这么做；听众是不是更想看，没有人测过。
 
 ## transitions.md
 
@@ -31,6 +33,8 @@ Pentagram 的 MIT Media Lab 案例、Bjango 光学调整公式、huashu-design�
 Datawrapper 博客、FT Visual Vocabulary（MIT）、NN/g、Nigel Holmes 访谈。
 
 ## illustration-icon.md
+
+生图一节 2026年12月24日重写，参考 Codex 自带的 imagegen 说明，加上一次实测：两张图，约两分钟。
 
 Lucide 图标指南（ISC）、Material 图标网格（旧版）、Wikimedia Codex、GitLab Pajamas、taste-skill（MIT）。
 
@@ -56,6 +60,8 @@ impeccable、Vercel 指南、Linear 改版记录、Apple HIG、Android 无障碍
 
 ## review.md
 
+逐页复述、留底再挑、模型说“可以了”不算数，见 slides-docs.md 那几篇论文。
+
 Anthropic《Harness design for long-running application development》、Claude Code 官方最佳实践、Lenny's Newsletter 上 Anshu Chimala 的流程。
 
 ## slides-docs.md
@@ -64,7 +70,9 @@ frontend-slides（MIT）、ppt-master（MIT）、Kami（MIT）、academic-pptx-s
 
 封面、节奏表和数据页参考 @contraben 的真人稿对照、@op7418、@kumiko_shiraki、@yamachan_ai_log。
 
-“不像 AI 做的”一节参考 yoshitakagiii/natural-slides（MIT）和 @SuguruKun_ai 的 PPT 规则。
+2026年12月24日重写。“先看真的、三选一、先做难页”参考 addsumtech/slides_maker（MIT）、alchaincyf/huashu-design（MIT）、Duarte 公司讲过的做法。“讲原理”参考 minorun365/minorun-marp-skill（Apache-2.0）、yoshitakagiii/natural-slides（MIT）、@fujikururi 的对照文章（全文收费，只读到公开部分）。“让人想看”一节来自拆一份用户发来当参考的课堂汇报。这些是经验，没有拿同一份学生答辩让真人评委比过。
+
+几篇论文给的方向：看得清和整份的疏密起伏，比颜色鲜艳更和人的排名相关（SlidesGen-Bench，arXiv 2601.09487，是相关，不是因果）；看着渲染图改，第一轮收获最大（2604.05839，模型打分，测的是网页）；模型评委和真人打分的相关可以低到 0.22（AeSlides，2604.22840）；给模型有定义的毛病清单，误报从 34.6% 降到 9.6%（SlideAudit，2508.03630）。
 
 ## social.md
 

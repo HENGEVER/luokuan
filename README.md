@@ -17,7 +17,9 @@
 - **一样不变，其余放开**。不变的那样给主线，变的那些给惊喜。
 - **分三档劲头**。简历该安静，短片该炫，不拿一套“高级感”管所有东西。
 - **字也是设计**。`references/words.md` 管作品里的字要不要写、写什么、摆在哪：字是平的、少的，炫交给画面，不说 AI 腔。
-- **答辩有专门一份**。`references/defense.md` 教怎么把项目拆成小块讲清楚，一张总图走到底，连评委会问什么都列好了。
+- **答辩有专门一份**。`references/defense.md` 教怎么跟着具体的一趟讲下来，最难的那处让同一张真画面连着长几页，连评委会问什么都列好了。
+- **成套的先选路**。拿最难的一页做三种骨架不同的小样，你挑一张再铺开。
+- **证据和气氛分开**。结果只用真截图，封面和背景可以生图，`scripts/photo.py` 能调用本机的 Codex 出图。
 - **先治割裂，再谈转场**。`references/transitions.md`：先定一样东西从头走到尾，再搭路过的地方。
 - **审的是人，不是清单**。`references/review.md` 请来的评审像老设计师坐在旁边说话：哪一秒走了神，为什么，怎么改。
 - **能接着做**。`scripts/flow.py` 把建目录、渲染、检查、送审串起来，中断了跑一次就知道下一步。
@@ -58,12 +60,13 @@ git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 | `scripts/subset.py` | 把中文字体裁成只剩用到的字，几 MB 变几十 KB | Python 3 |
 | `scripts/blender_start.py` | 能直接跑的 Blender 起步场景，复制出来改 | Blender 4.2 以上，在 5.3 上测过 |
 | `scripts/draw.py` | 在合题的候选里随机抽一个 | Python 3 |
+| `scripts/photo.py` | 用本机的 Codex 出图 | Python 3，登录过的 Codex；会用掉 ChatGPT 额度 |
 
 工具只报线索。好不好看，要打开图看。
 
 ## 实测过什么
 
-下面三轮测的是改名前的版本，现在这版改动很大，还没有重新比过。同一道题，一个新代理带着 skill 做，另一个不带，再请没看过过程的新代理匿名盲评。
+下面三轮测的是改名前的版本（2026年12月24日又重写了 PPT 和答辩两份），现在这版改动很大，还没有重新比过。同一道题，一个新代理带着 skill 做，另一个不带，再请没看过过程的新代理匿名盲评。
 
 | 轮 | 题目 | 结果 |
 |---|---|---|
@@ -87,6 +90,7 @@ git clone https://github.com/HENGEVER/luokuan.git ~/.claude/skills/luokuan
 - zarazhangrui/frontend-slides（MIT）、hugohe3/ppt-master（MIT）、tw93/Kami（MIT）、Gabberflast/academic-pptx-skill（MIT）
 - obra/superpowers（MIT）、mattpocock/skills（MIT）、elayadesign/ai-design-skills（MIT）
 - John Lasseter《Principles of Traditional Animation Applied to 3D Computer Animation》（SIGGRAPH 1987）、alchaincyf/huashu-motion（MIT）、Leonxlnx/cinetic（MIT）
+- addsumtech/slides_maker（MIT）、minorun365/minorun-marp-skill（Apache-2.0）、forguse/ref-to-pptx-skill（MIT）
 - petergyang/no-ai-slop（MIT）、LifelongLazyLearner/qu-ai-wei（MIT）、yoshitakagiii/natural-slides（MIT）
 - LottieFiles/motion-design-skill（MIT）、heygen-com/hyperframes（Apache-2.0）、scenario-labs/skills（MIT）
 - W3C《中文排版需求》、WCAG 2.2、Apple HIG、Datawrapper 博客、NN/g、Butterick《Practical Typography》
